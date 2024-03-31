@@ -1,6 +1,10 @@
 David Everitt
 
+![e0566f55b656a010b898d9c4c4de074](https://github.com/BlannyTian/Group-423-Healthcare-Chatbot/assets/57102878/6b476891-8f6d-4f54-b190-b21c404ab9d6)
+
 Blanny Tian
+
+![e105d54bc2ab0272d1ebeab34111db3](https://github.com/BlannyTian/Group-423-Healthcare-Chatbot/assets/57102878/d526afa2-0bc5-4baf-ac54-a5a115fd49fe)
 
 Delin Gu
 
