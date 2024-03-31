@@ -8,12 +8,12 @@ Blanny Tian
 
 Delin Gu
 
-![55b0860e92ed05667277ebc12cd89c2](https://github.com/BlannyTian/Group-423-Healthcare-Chatbot/assets/57102878/38d505d6-b521-4721-8de4-ed941a4eeda1)
+![77e9caa3f4a706d9e7fa215048abc2d](https://github.com/BlannyTian/Group-423-Healthcare-Chatbot/assets/57102878/cd75597d-17cd-4b42-bf4b-711d9cc9376b)
 
 Taha Subzwari
 
-![ce2f9d0ba065c2fdfa50e48b121e6ac](https://github.com/BlannyTian/Group-423-Healthcare-Chatbot/assets/57102878/9ef8ee67-a80a-4171-b189-01562a34b75a)
+![c9c485f7ca779d4b43b3324a3c1987b](https://github.com/BlannyTian/Group-423-Healthcare-Chatbot/assets/57102878/ba3ad667-adf0-4b27-92cd-ec2115758f1c)
 
 Ash Vijay
 
-![0a99d19d1f2a1844211bc49183fa810](https://github.com/BlannyTian/Group-423-Healthcare-Chatbot/assets/57102878/cb907658-a45a-4bcf-8ddb-2e5582136eb7)
+![c4fbf71904acf0dfbf94cd59925e07b](https://github.com/BlannyTian/Group-423-Healthcare-Chatbot/assets/57102878/d904363b-12b8-4271-bc98-b8b0447cc665)
