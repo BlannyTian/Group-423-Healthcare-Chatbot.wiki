@@ -1,6 +1,6 @@
 David Everitt
 
-![e0566f55b656a010b898d9c4c4de074](https://github.com/BlannyTian/Group-423-Healthcare-Chatbot/assets/57102878/6b476891-8f6d-4f54-b190-b21c404ab9d6)
+![image](https://github.com/BlannyTian/Group-423-Healthcare-Chatbot/assets/57102878/06715f7f-f2c6-410c-876f-6b2de32fe597)
 
 Blanny Tian
 
